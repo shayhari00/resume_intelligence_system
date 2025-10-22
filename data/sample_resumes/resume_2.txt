@@ -1,0 +1,5 @@
+Jane Smith
+NLP Researcher
+Experience: 2 years focused on NLP, transformers and fine-tuning BERT models. Implemented tokenization pipelines and worked with PyTorch.
+Skills: NLP, Transformers, PyTorch, HuggingFace, Python, Git
+Education: M.S. in CS

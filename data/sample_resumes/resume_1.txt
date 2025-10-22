@@ -1,0 +1,5 @@
+John Doe
+Senior Machine Learning Engineer
+Experience: 4 years in machine learning and deep learning. Built and deployed models using Python, TensorFlow, and Docker.
+Skills: Python, Machine Learning, Deep Learning, TensorFlow, Docker, AWS, SQL, Git
+Education: B.Tech in Computer Science
